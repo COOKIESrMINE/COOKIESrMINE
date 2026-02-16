@@ -15,7 +15,7 @@ I enjoy designing complex AI models (even when I don’t need to 😄) and explo
 - Artificial Intelligence
 - Cybersecurity & system design
 - Clean architecture & performance
-- Evangelion
+- Anime: Evangelion
 - Toyota Supras
 
 ## 💻 Tools & Languages
@@ -23,7 +23,7 @@ I enjoy designing complex AI models (even when I don’t need to 😄) and explo
 - Rust
 - React
 - TypeScript
-- Git & GitHub
+
 
 ## 📫 How to Reach Me
 - ???
